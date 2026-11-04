@@ -1,0 +1,19 @@
+{
+  "name": "felix-email-manager",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Persoonlijke AI Email Manager: dagelijkse inbox-analyse, conceptantwoorden, actiepunten en een ochtendrapport (Gmail + Claude)",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "auth": "node src/cli.js auth",
+    "run": "node src/cli.js run",
+    "sync": "node src/cli.js sync",
+    "report": "node src/cli.js report --force",
+    "status": "node src/cli.js status",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.5.0"
+  }
+}

@@ -1,0 +1,44 @@
+name: AI Email Manager
+
+on:
+  schedule:
+    # 08:00 Europe/Amsterdam = 07:00 UTC in de winter, 06:00 UTC in de zomer.
+    # Beide tijden staan erin; het script stuurt het rapport maar één keer per dag, vanaf 08:00 lokale tijd.
+    - cron: '0 6 * * *'
+    - cron: '0 7 * * *'
+    # Overdag om de twee uur: nieuwe mail verwerken en urgente zaken direct melden.
+    - cron: '23 9-21/2 * * *'
+  workflow_dispatch:
+    inputs:
+      force_report:
+        description: 'Rapport nu versturen'
+        type: boolean
+        default: false
+
+concurrency:
+  group: email-manager
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --omit=dev
+      - name: Inbox verwerken
+        env:
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          ANTHROPIC_EFFORT: ${{ vars.ANTHROPIC_EFFORT }}
+        run: node src/cli.js run ${{ inputs.force_report && '--force-report' || '' }}

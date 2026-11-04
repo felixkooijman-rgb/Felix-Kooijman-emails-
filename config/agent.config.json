@@ -1,0 +1,37 @@
+{
+  "owner": {
+    "name": "Felix Kooijman",
+    "extraAddresses": []
+  },
+  "timezone": "Europe/Amsterdam",
+  "reportHour": 8,
+  "language": "nl",
+
+  "vipSenders": [],
+  "ignoreSenders": [],
+
+  "initialLookbackDays": 7,
+  "maxThreadsPerRun": 60,
+  "maxOpenThreadsToRefresh": 150,
+
+  "createDrafts": true,
+  "signature": "Met vriendelijke groet,\nFelix Kooijman",
+  "replyStyle": "Professioneel, natuurlijk en menselijk. Kort en duidelijk. Pas de toon aan de afzender aan (informeel bij vrienden/bekenden, zakelijk bij bedrijven). Schrijf in de taal van de ontvangen e-mail.",
+
+  "labels": {
+    "enabled": true,
+    "starImportant": true
+  },
+
+  "alerts": {
+    "enabled": true,
+    "deadlineWarnHours": 24
+  },
+
+  "followUp": {
+    "afterDays": 3,
+    "lookbackDays": 30
+  },
+
+  "staleAfterDays": 3
+}
