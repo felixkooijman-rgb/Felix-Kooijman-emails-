@@ -958,7 +958,7 @@ def sfx_track():
 
     w = whoosh()
     for s in SCENES[1:-1]:
-        add(w, s - 0.12, 0.35)
+        add(w, s - 0.12, 0.10)
     add(thud(), T(4.56), 0.6)            # reep valt in beeld
     add(thud(), T(25.4), 0.8)            # stempel
     add(thud(), T(27.9), 0.9)            # hamer
