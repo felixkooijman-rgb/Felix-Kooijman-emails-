@@ -1,0 +1,59 @@
+BRONNEN & FACTCHECK — Tony's Chocolonely
+Gecontroleerd op 2 december 2026. Status: F = feit (meerdere bronnen), E = eigen opgave van het bedrijf,
+S = schatting/berichtgeving, P = parafrase.
+
+1. Teun van de Keuken, journalist bij Keuringsdienst van Waarde, gaf zichzelf aan als "chocoladecrimineel"   [F]
+   - https://en.wikipedia.org/wiki/Teun_van_de_Keuken
+   - https://www.dutchnews.nl/features/2007/02/sweet_revenge-2/
+   - https://nl.tonyschocolonely.com/en/blogs/missie/10-year-tonys-blog-5-chocolate-criminal-without-you-knowing
+   Let op: bronnen noemen 2004 of 2005 voor de aangifte, daarom staat er in de video geen jaartal bij.
+
+2. Niet vervolgd (rechter, 5 april 2007)                                                              [F]
+   - https://boeddhistischdagblad.nl/nieuws/4788-slaafvrije-chocola-bestaat-zes-jaar-en-is-nog-steeds-een-topper
+   - https://www.dutchnews.nl/features/2007/02/sweet_revenge-2/
+
+3. Het grootste deel van de cacao komt uit Ivoorkust en Ghana                                         [F]
+   - ICCO-productiecijfers (Ivoorkust + Ghana samen ruim de helft van de wereldproductie)
+   - https://www.dol.gov/agencies/ilab/child-labor-cocoa
+
+4. 1,56 miljoen kinderen in kinderarbeid in de cacao (Ivoorkust + Ghana, seizoen 2018/19)            [F/S]
+   - https://norc.org/content/dam/norc-org/pdfs/NORC%202020%20Cocoa%20Report_English.pdf
+   - https://www.confectionerynews.com/Article/2020/10/19/NORC-final-report-released-finds-over-1m-cases-of-child-labour-in-West-Africa-s-cocoa-sector/
+   Het is een schatting op basis van onderzoek; de regeringen van Ivoorkust en Ghana hebben kritiek op de methode.
+
+5. Eerste reep 29 november 2005: 5.000 repen gemaakt, 15.000 besteld                                [E]
+   - https://nl.tonyschocolonely.com/en/blogs/campaigns/tonys-chocolonely-5-years
+   - https://boeddhistischdagblad.nl/nieuws/4788-slaafvrije-chocola-bestaat-zes-jaar-en-is-nog-steeds-een-topper
+   Het aantal van 15.000 komt van het bedrijf zelf.
+
+6. Naam: Teun -> Tony (makkelijker uit te spreken), "lonely" = alleen in de strijd                  [E]
+   - https://uk.tonyschocolonely.com/blogs/news/its-chocolonely-not-chocoloney
+   - https://en.wikipedia.org/wiki/Tony%27s_Chocolonely
+
+7. Ongelijke stukken staan voor de ongelijke verdeling in de chocoladeketen                          [F]
+   - https://fortune.com/europe/article/tonys-chocolonely-fastest-chocolatiers-cocoa-industry/
+   - https://www.tastingtable.com/1943142/tonys-chocolonely-chocolate-bars-details
+   Noot: de reep in de video is een eigen illustratie en geen kopie van het echte vormontwerp.
+
+8. Omzet ca. €240 miljoen (boekjaar tot 30-09-2025, +20%), VS de grootste markt                     [S]
+   - https://www.grocerygazette.co.uk/2026/02/04/tonys-chocolonely-cocoa-price/
+   - https://www.thembsgroup.co.uk/external/tonys-chocolonely-delivers-revenue-volume-and-profit-growth-despite-cocoa-price-pressures/
+   Komt uit berichtgeving over het FAIR-jaarverslag 2024/25. Controleer dit vóór publicatie in het originele
+   jaarverslag. Het jaar ervoor was het ruim €200 miljoen.
+
+9. Feb. 2021 van de Slave Free Chocolate-lijst gehaald vanwege Barry Callebaut                      [F]
+   - https://www.foodnavigator.com/Article/2021/02/16/Tony-s-Chocolonely-axed-from-Slave-Free-Chocolate-list-defends-ties-with-Barry-Callebaut
+   - https://www.dutchnews.nl/news/2021/02/tonys-chocolonely-removed-from-ethical-chocolate-list-due-to-belgian-link/
+   - https://www.just-food.com/news/tonys-chocolonely-dropped-from-slave-free-chocolate-list-over-barry-callebaut-links
+
+10. Standpunt Tony's: ze werken bewust met Barry Callebaut om te laten zien dat volledige traceerbaarheid
+    op schaal kan                                                                                     [P]
+   - https://tonyschocolonely.com/blogs/news/why-we-are-not-on-all-lists-of-ethical-chocolate-brands
+   - FoodNavigator (zie 9)
+   In beeld staat dit als "vrij vertaald", want het is geen letterlijk citaat.
+
+GEBRUIKT MATERIAAL
+- Alle illustraties en animaties zijn zelf in code getekend (render.py). Er zijn geen logo's of
+  merkafbeeldingen van derden gebruikt; de merknaam staat alleen als tekst in beeld.
+- Voice-over: ElevenLabs v4, stem "Daan" (via Runway). Muziek: AI-gegenereerd via Runway.
+- Geluidseffecten: zelf gesynthetiseerd (numpy).

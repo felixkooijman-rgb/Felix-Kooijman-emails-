@@ -1,0 +1,60 @@
+DE ZOLDERKAMER — REEL #1: TONY'S CHOCOLONELY
+Titel: "Hij gaf zichzelf aan bij de politie… voor chocola"
+Lengte: 76 s · 9:16 · 1080x1920 · 30 fps
+Stem: Daan (Energetic and natural, NL) · ElevenLabs v4 via Runway · 1,08x versneld
+Muziek: Runway Lyria-track ("documentary bed"), automatisch zachter onder de stem
+
+====================================================================
+HOOKS (3 formules, score 0–100: concreet / spanning / herkenbaar / snel)
+====================================================================
+A. Fout die goud werd / Ruzie — "Deze man gaf zichzelf aan bij de politie. Zijn misdaad? Hij at chocola."
+   Schermtekst: "Hij gaf zichzelf aan bij de politie."            -> 88  (GEKOZEN)
+   concreet 20/25 · spanning 25/25 · herkenbaar 20/25 · snelheid 23/25
+B. Prijs-in-je-hand — "Jij betaalt ruim drie euro voor een reep met rare, ongelijke stukken. Dat is expres."
+   Schermtekst: "Waarom zijn deze stukken ongelijk?"              -> 74
+   (prijs verschilt per winkel -> moet als {{prijs}} worden gecontroleerd)
+C. Verborgen eigenaar/twist — "Het 'slaafvrije' chocolademerk dat van een slaafvrij-lijst werd gegooid."
+   Schermtekst: "Van de lijst geschrapt."                         -> 69
+   (sterke twist, maar verraadt het einde)
+
+====================================================================
+SCRIPT PER SCÈNE (videotijd in seconden)
+====================================================================
+#  | Tijd        | Hoofdstuk | Voice-over                                                        | Kop in beeld                          | Beeld / animatie                                             | Geluid
+01 | 00.0–05.6   | Misdaad   | Deze man gaf zichzelf aan bij de politie. Zijn misdaad? Hij at chocola. | WAARGEBEURD · Hij gaf zichzelf aan bij de politie. | "GEZOCHT"-poster zoomt in (1,25 -> 1,0); bij "chocola" valt een reep in beeld | thud
+02 | 05.6–13.3   | Cacao     | Teun van de Keuken, journalist bij de Keuringsdienst van Waarde, duikt in de cacao. Het grootste deel komt uit Ivoorkust en Ghana. | 01 · Een tv-man duikt in de cacao | Retro-tv met programmanaam; whip naar gestileerde kaart, pins vallen op Ivoorkust/Ghana, cacaopeul | whoosh
+03 | 13.3–19.0   | Cacao     | En daar werken volgens onderzoek zo'n 1,56 miljoen kinderen in de cacaoteelt. | 02 · Wie plukt jouw cacao? | Teller 0 -> 1.560.000 + raster kind-iconen kleurt in | whoosh
+04 | 19.0–25.4   | Aangifte  | Teuns redenering: wie die chocola koopt, is medeplichtig. Dus meldt hij zich als chocoladecrimineel. | 03 · Ik ben een chocolade-crimineel | Proces-verbaal vult zich; rode stempel slaat neer | thud (stempel)
+05 | 25.4–28.7   | Aangifte  | Vervolgd wordt hij nooit. Dus pakt hij het zelf aan. | Vervolgd? Nooit. | Rechtershamer slaat, impactlijnen, "Rechter 2007: geen vervolging" | thud (hamer)
+06 | 28.7–34.2   | De reep   | In 2005 laat hij vijfduizend repen maken. Er worden er vijftienduizend besteld. | 04 · Dan maakt hij 'm zelf | Staafgrafiek 5.000 vs 15.000 + badge "3× zoveel" | pops
+07 | 34.2–40.6   | De reep   | De naam? Teun wordt Tony. En lonely, omdat hij zich de enige voelt die dit probleem aanpakt. | Waar komt die naam vandaan? | TEUN doorgestreept -> TONY; LONELY -> CHOCO+LONELY | pops
+08 | 40.6–47.4   | De reep   | Zelfs de reep vertelt het verhaal. De stukken zijn expres ongelijk verdeeld. Net als de winst in de chocoladeketen. | Waarom die rare stukken? | Eigen getekende reep valt uiteen in ongelijke stukken; pil "Ongelijk = de keten" | whoosh
+09 | 47.4–53.9   | Groei     | Twintig jaar later: zo'n tweehonderdveertig miljoen euro omzet. En Amerika is nu de grootste markt. | 05 · Van 5.000 repen naar een miljoenenbedrijf | Twee meetpunten (2005 -> 2024/25, geen verzonnen tussenwaarden), teller -> €240 mln, pil "Grootste markt: VS" | whoosh
+10 | 53.9–66.1   | Twist     | Maar dan de twist. In 2021 wordt Tony's van een lijst met slaafvrije chocolade gehaald. De reden? Hun chocola wordt gemaakt door Barry Callebaut. Een van de reuzen die ze juist willen veranderen. | 06 · Van de lijst geschrapt | Rode flits, achtergrond wordt donker; lijst waarop Tony's wordt doorgestreept (schudt); fabriek "Barry Callebaut" | impact + thud
+11 | 66.1–70.3   | Twist     | Tony's zegt: zo bewijzen we dat het óók op grote schaal kan. | Het antwoord van Tony's | Quotekaart (vrij vertaald) | whoosh
+12 | 70.3–76.1   | Twist     | Slim, het systeem van binnenuit veranderen? Of verraad aan je eigen missie? | JOUW OORDEEL · Slimme zet of verraad? | Kaarten SLIM vs VERRAAD + "Wat vind jij? Zeg het in de reacties." Alle hoofdstukken afgevinkt | pops
+
+Vaste elementen in elke scène: merknaam "DE ZOLDERKAMER" linksboven, rode label-pil, titel die woord voor woord opkomt,
+hoofdstukkenbalk (? -> ✓) boven de Instagram-veilige zone, ondertiteling in donkere kaders, bron klein in beeld,
+licht bewegend raster op de achtergrond met langzame camera-zoom en whip-overgangen met bewegingsonscherpte.
+
+====================================================================
+ELEVENLABS-TEKST (één blok)
+====================================================================
+[intrigued] Deze man gaf zichzelf aan bij de politie. Zijn misdaad? Hij at chocola. [pause]
+Teun van de Keuken, journalist bij de Keuringsdienst van Waarde, duikt in de cacao. Het grootste deel komt uit Ivoorkust en Ghana. [pause]
+En daar werken volgens onderzoek zo'n 1,56 miljoen kinderen in de cacaoteelt. [pause]
+Teuns redenering: wie die chocola koopt, is medeplichtig. Dus meldt hij zich als chocoladecrimineel. [pause]
+Vervolgd wordt hij nooit. Dus pakt hij het zelf aan. [pause]
+In 2005 laat hij vijfduizend repen maken. Er worden er vijftienduizend besteld. [pause]
+De naam? Teun wordt Tony. En lonely, omdat hij zich de enige voelt die dit probleem aanpakt. [pause]
+Zelfs de reep vertelt het verhaal. De stukken zijn expres ongelijk verdeeld. Net als de winst in de chocoladeketen. [pause]
+Twintig jaar later: zo'n tweehonderdveertig miljoen euro omzet. En Amerika is nu de grootste markt. [pause]
+[serious] Maar dan de twist. In 2021 wordt Tony's van een lijst met slaafvrije chocolade gehaald. De reden? Hun chocola wordt gemaakt door Barry Callebaut. Een van de reuzen die ze juist willen veranderen. [pause]
+Tony's zegt: zo bewijzen we dat het óók op grote schaal kan. [pause]
+[curious] Slim, het systeem van binnenuit veranderen? Of verraad aan je eigen missie?
+
+====================================================================
+OPNIEUW RENDEREN
+====================================================================
+python3 render.py all      (frames -> audio -> mux -> cover -> storyboard)
