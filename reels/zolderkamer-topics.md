@@ -5,5 +5,8 @@ Gebruik deze lijst om te voorkomen dat een merk twee keer wordt gemaakt.
 | Datum | Merk | Invalshoek | Hookformule | Map | Status |
 |---|---|---|---|---|---|
 | 2026-12-02 | Tony's Chocolonely | Journalist geeft zichzelf aan → eigen reep → twist met Barry Callebaut | Fout die goud werd / Ruzie | `2026-12-02_tonys-chocolonely/` | Geplaatst op Instagram; TikTok handmatig |
-| 2026-12-03 16:00 | Coolblue | 300+ webshops → alles naar coolblue.nl; recordomzet maar lager resultaat | Fout die goud werd | `2026-12-03_1600_coolblue/` | Ingepland (Instagram) |
+| 2026-12-03 16:00 | Stëlz | €50.000 spaargeld in 100.000 blikjes → corona → viraal nep-ongeluk → Heineken stapt in | Klein begin / Twist | `2026-12-03_1600_stelz/` | Ingepland (Instagram) |
+| — | Coolblue | 300+ webshops → alles naar coolblue.nl; recordomzet maar lager resultaat | Fout die goud werd | `2026-12-03_1600_coolblue/` | Klaar, op de plank (vervangen door Stëlz) |
 | 2026-12-03 19:00 | LEGO | Bijna failliet 2003 → nummer 1; Legoland verkocht en teruggekocht | Bijna-failliet | `2026-12-03_1900_lego/` | Ingepland (Instagram) |
+
+Richting (feedback Felix, 2 dec.): kies populaire, trending merken voor een jong publiek (zoals Stëlz), niet alleen 'degelijke' bedrijven.

@@ -1,0 +1,22 @@
+DE ZOLDERKAMER — STËLZ · 72,9 s · 9:16 · stem Daan (1,08x)
+
+HOOKS (score)
+A. Klein begin + ramp: "Twee vrienden staken hun spaargeld in 100.000 blikjes. En toen ging alles dicht."  -> 88 (GEKOZEN)
+B. Viraal: "Deze vrachtwagen verloor een straat vol blikjes. Alleen: het was nep."                  -> 80
+C. Twist vooraf: "Het hipste drankje van Nederland is nu deels van Heineken."                          -> 70
+
+VOICE-OVER (exacte tekst)
+Twee vrienden staken hun spaargeld in honderdduizend blikjes. En toen ging alles dicht. Dit is het verhaal van Stëlz.
+November 2020. Milan Voet en Glenn Cornelisse. Twintigers, nul ervaring in drank.
+Ze bestellen honderdduizend blikjes hard seltzer bij een Duitse producent. Kosten: vijftigduizend euro. Hun eigen spaargeld.
+Het plan: kroegen en supermarkten. Maar dan: corona. Kroegen dicht. Festivals afgelast.
+In 2021 stapt Monica Geuze in als aandeelhouder. Samen met ID&T, van de grote festivals.
+Albert Heijn neemt het op. Daarna Jumbo. Het jaar voor de grote deal: zes en een half miljoen blikjes.
+En dan, op één april: een vrachtwagen verliest een straat vol blikjes. Ruim zeven miljoen views. Tweehonderdduizend reacties.
+Alleen: het was nep. Gemaakt met AI, voor minder dan duizend euro.
+Maar dan de twist. Die twee vrienden met hun spaargeld? In mei 2024 koopt Heineken zich in.
+Inmiddels tientallen miljoenen blikjes per jaar. Het doel: honderd miljoen.
+Dus: slimme zet? Of uitverkocht?
+
+SCÈNES: zie Storyboard.pdf (12 scènes, hoofdstukken Start / Corona / Groei / Viraal / Twist).
+Opnieuw renderen: python3 render.py all
