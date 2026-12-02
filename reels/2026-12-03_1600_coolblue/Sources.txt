@@ -1,0 +1,22 @@
+BRONNEN & FACTCHECK — Coolblue (gecontroleerd 2 dec. 2026)
+F = feit (meerdere bronnen), E = eigen opgave, S = schatting/berichtgeving
+
+1. Opgericht 1999 door Pieter Zwart, Paul de Jong en Bart Kuijpers, vanuit Zwarts studentenkamer          [F]
+   https://aboutcoolblue.com/en/history/ · https://en.wikipedia.org/wiki/Coolblue
+2. Eerste shop mp3man.nl (later mp3shop.nl), mp3-spelers; daarna PDAshop.nl                              [F]
+   https://en.wikipedia.org/wiki/Coolblue · https://aboutcoolblue.com/en/history/
+   Bronnen verschillen of PDAshop in 2000 of 2001 opende, daarom staat er in de video geen jaartal bij.
+3. Meer dan 300 losse webshops                                                                           [F/S]
+   https://radar.avrotros.nl/artikel/coolblue-stopt-met-kleine-webwinkels-25701 ("meer dan driehonderd")
+   https://www.emerce.nl/nieuws/coolblue-sluit-diverse-losse-webwinkels (325) · mtsprout (319)
+4. Juni 2018: alle webshops samengevoegd onder coolblue.nl; reden: makkelijker vindbaar onder één naam   [F]
+   https://www.retaildetail.eu/news/electronics/coolblue-closes-hundreds-web-shops/
+5. Slogan "Alles voor een glimlach"                                                                     [E]
+6. Omzet 2024 €2,46 mld; omzet 2025 €2,56 mld (record)                                                  [F]
+   https://www.dutchitchannel.nl/news/595991/coolblue-behaalt-opnieuw-recordomzet
+   https://nieuws.nl/economie/coolblue-boekt-recordomzet-door-snellere-groei-in-duitsland
+7. Ebitda 2024 €97,8 mln → 2025 €86,5 mln (−11,6%)                                                     [F]
+   Dezelfde twee bronnen. In de VO heet dit "bedrijfsresultaat"; in beeld staat "EBITDA".
+
+MATERIAAL: alle illustraties zijn zelf getekend (render.py), er is geen Coolblue-logo gebruikt. De voice-over
+(stem "Daan", ElevenLabs v4) en de muziek zijn met AI gemaakt via Runway. De geluidseffecten zijn zelf gesynthetiseerd.

@@ -1,0 +1,10 @@
+DE ZOLDERKAMER — LEGO · 65,6 s · 9:16 · stem Daan (1,08x)
+
+HOOKS (score)
+A. Bijna-failliet: "LEGO stond ooit op de rand van faillissement."                     -> 84 (GEKOZEN)
+B. Onverwacht cijfer: "Dit speelgoedmerk verloor $300 miljoen in één jaar."            -> 76
+C. Fout die goud werd: "LEGO verkocht Legoland… en kocht het later terug."             -> 70
+
+SCÈNES: zie Storyboard.pdf (12 scènes, hoofdstukken Chaos / Crisis / Redding / Comeback / Twist).
+VOICE-OVER: zie render.py (lijst SENT); de originele tekst staat in de Runway-taak "Zolderkamer - LEGO VO".
+Opnieuw renderen: python3 render.py all

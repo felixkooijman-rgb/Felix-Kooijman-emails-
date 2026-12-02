@@ -1,0 +1,10 @@
+DE ZOLDERKAMER — COOLBLUE · 63,5 s · 9:16 · stem Daan (1,08x)
+
+HOOKS (score)
+A. Fout die goud werd: "Dit bedrijf had ooit meer dan 300 webwinkels. En gooide ze allemaal weg."  -> 86 (GEKOZEN)
+B. Klein begin: "Coolblue begon op een studentenkamer met… mp3-spelers."                          -> 72
+C. Onverwacht cijfer: "Recordomzet van €2,5 miljard, en tóch daalt het resultaat."                -> 64
+
+SCÈNES: zie Storyboard.pdf (11 scènes, hoofdstukken Begin / Webshops / 300+ / 2018 / Omzet / Addertje).
+VOICE-OVER: zie render.py (lijst SENT); de originele tekst staat in de Runway-taak "Zolderkamer - Coolblue VO".
+Opnieuw renderen: python3 render.py all

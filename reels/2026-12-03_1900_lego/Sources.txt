@@ -1,0 +1,26 @@
+BRONNEN & FACTCHECK — LEGO (gecontroleerd 2 dec. 2026)
+F = feit, E = eigen opgave, S = schatting/berichtgeving
+
+1. Begin jaren 2000: uitbreiding naar pretparken, videogames en kleding                                [F]
+   https://www.imd.org/research-knowledge/strategy/case-studies/the-lego-group-family-business-resilience-a/
+   https://knowledge.wharton.upenn.edu/article/innovation-almost-bankrupted-lego-until-it-rebuilt-with-a-better-blueprint/
+2. Sommige sets werden met verlies verkocht (onderdelen duurder dan de verkoopprijs)                    [S]
+   https://www.entrepreneur.com/article/231447 (citeert Mark Stafford)
+3. 2003: verlies ca. $300 mln (Wharton); schuld ca. DKK 5 mld ≈ $800 mln (IMD)                         [S]
+   Andere bronnen noemen andere verliesmaatstaven (Irish Times: operationeel verlies DKK 1,6 mld).
+4. Jørgen Vig Knudstorp, oud-McKinsey-consultant, CEO vanaf 2004                                       [F]
+5. Bijna de helft van de banen in Billund verdween; productie deels naar Tsjechië en Mexico             [F]
+   https://www.irishtimes.com/business/another-brick-in-the-wall-1.643471
+6. Legoland in 2005 verkocht (aan Merlin/Blackstone) om de schulden af te lossen                       [F]
+   https://nzherald.co.nz/business/lego-sells-theme-parks-to-blackstone/AAJH56SNQDAJUZ622PMHA3YRTM
+7. 2005 weer winst (nettowinst DKK 214 mln)                                                            [F]
+   The Irish Times (zie 5)
+8. 1e helft 2014: LEGO ≈ $2,03 mld omzet vs Mattel ≈ $2,0 mld                                          [F]
+   https://money.com/lego-largest-toy-company-mattel/ · https://fortune.com/2014/09/04/barbie-schmarbie-lego-is-now-the-worlds-top-toymaker/
+9. Omzet 2025: DKK 83,5 mld (≈ €11,2 mld bij koers 7,46)                                               [F]
+   https://www.lego.com/de-de/aboutus/news/2026/march/the-lego-group-delivers-record-results-in-2025-driven-by-strong-brand-and-innovative-portfolio
+10. 2019: KIRKBI (familieholding) neemt samen met Blackstone en CPPIB Merlin (o.a. Legoland) over       [F]
+   https://fortune.com/2019/06/28/legoland-lego-family-acquires-theme-parks/
+
+MATERIAAL: de bouwsteen is een eigen, generieke tekening; er is geen LEGO-logo gebruikt. De voice-over
+(stem "Daan") en de muziek zijn met AI gemaakt via Runway. De geluidseffecten zijn zelf gesynthetiseerd.
