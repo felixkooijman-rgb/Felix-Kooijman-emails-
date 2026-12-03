@@ -10,3 +10,10 @@ Gebruik deze lijst om te voorkomen dat een merk twee keer wordt gemaakt.
 | 2026-12-03 19:00 | LEGO | Bijna failliet 2003 → nummer 1; Legoland verkocht en teruggekocht | Bijna-failliet | `2026-12-03_1900_lego/` | Ingepland (Instagram) |
 
 Richting (feedback Felix, 2 dec.): kies populaire, trending merken voor een jong publiek (zoals Stëlz), niet alleen 'degelijke' bedrijven.
+
+## Backlog: opkomende Nederlandse start-ups (feedback Felix, 3 dec.)
+| Merk | Invalshoek | Status |
+|---|---|---|
+| Upfront | Eiwitreep die AH eerst niet wilde → €70 mln omzet → eigen supermarkt | Script + bronnen klaar (`2026-12-xx_upfront/`), wacht op voice-over-credits |
+| Hears | Stijlvolle oordoppen na gehoorschade, $22 mln omzet 2025 (Forbes 30 under 30) | Onderzoeken |
+| Meroda Cosmetics | Oprichter 27, zonder investeerders naar bijna €50 mln omzet (Quote) | Onderzoeken |
