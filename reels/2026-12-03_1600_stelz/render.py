@@ -61,7 +61,7 @@ SCENES = [
 ]
 BOARD = [
     "HOOK — Stapel pastelblikjes groeit, teller '100.000'; spaarvarken '€50.000' ernaast; stempel 'DICHT' slaat neer.",
-    "TITEL — Groot generiek blikje (geen logo) draait in beeld; naam 'Stëlz' + 'hard seltzer · 4,5%'.",
+    "TITEL — Echte Stëlz-blikjes (productfoto's) draaien in beeld; naam 'Stëlz' + 'hard seltzer · 4,5%'.",
     "TWEE VRIENDEN — Twee silhouetten met naamkaartjes; badge 'Nov. 2020'; pill '0 jaar drankervaring'.",
     "BESTELLING — Pallet met blikjes vult zich, teller 0 → 100.000; pijl uit 'Duitsland'; €50.000 spaargeld eraf.",
     "CORONA — Kaarten 'Kroegen' en 'Supermarkten' met vinkjes; daarna rode kruizen + stempel 'DICHT'.",
@@ -76,21 +76,29 @@ BOARD = [
 
 
 # ---------------------------------------------------------------- illustraties
+PHOTOS = [os.path.join(HERE, "Assets", "products", f) for f in (
+    "hard-seltzers_0.webp", "hard-seltzers_1.webp", "hard-seltzers_2.webp", "hard-seltzers_3.webp",
+    "hard-seltzers_5.webp")]
+_CAN_SRC = {}
+_CAN_OUT = {}
+
+
 def can(w=160, col=CAN_COLS[0], label=True):
-    """Generiek blikje (eigen tekening, geen logo)."""
+    """Echt Stëlz-blikje (productfoto van drinkstelz.com), geschaald op dezelfde hoogte als vroeger."""
+    k = CAN_COLS.index(col) if col in CAN_COLS else 0
+    key = (w, k)
+    if key in _CAN_OUT:
+        return _CAN_OUT[key]
+    if k not in _CAN_SRC:
+        src = Image.open(PHOTOS[k]).convert("RGBA")
+        _CAN_SRC[k] = src.crop(src.getbbox())
+    src = _CAN_SRC[k]
     h = int(w * 1.9)
+    cw = max(1, int(src.width * h / src.height))
+    ph = src.resize((cw, h), Image.LANCZOS)
     im = Image.new("RGBA", (w + 20, h + 20), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    x0, y0, x1, y1 = 10, 10, 10 + w, 10 + h
-    silver = (205, 205, 210)
-    d.rounded_rectangle((x0 + w * 0.06, y0, x1 - w * 0.06, y0 + h * 0.1), int(w * 0.08), fill=silver)
-    d.rounded_rectangle((x0, y0 + h * 0.06, x1, y1 - h * 0.04), int(w * 0.12), fill=col)
-    d.rounded_rectangle((x0 + w * 0.06, y1 - h * 0.08, x1 - w * 0.06, y1), int(w * 0.08), fill=silver)
-    d.rectangle((x0 + w * 0.12, y0 + h * 0.12, x0 + w * 0.22, y1 - h * 0.12), fill=mix(col, WHITE, 0.45))
-    if label:
-        rrect(d, (x0 + w * 0.12, y0 + h * 0.42, x1 - w * 0.12, y0 + h * 0.6), int(w * 0.06), fill=WHITE)
-        f = font(BLACK, max(10, int(w * 0.13)))
-        draw_text(d, ((x0 + x1) / 2, y0 + h * 0.51), "SELTZER", f, INK, "mm")
+    im.alpha_composite(ph, (10 + (w - cw) // 2, 10))
+    _CAN_OUT[key] = im
     return im
 
 
