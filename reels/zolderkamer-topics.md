@@ -14,6 +14,6 @@ Richting (feedback Felix, 2 dec.): kies populaire, trending merken voor een jong
 ## Backlog: opkomende Nederlandse start-ups (feedback Felix, 3 dec.)
 | Merk | Invalshoek | Status |
 |---|---|---|
-| Upfront | Eiwitreep die AH eerst niet wilde → €70 mln omzet → eigen supermarkt | Script + bronnen klaar (`2026-12-xx_upfront/`), wacht op voice-over-credits |
+| Upfront | Eiwitreep die AH eerst niet wilde → €70 mln omzet → eigen supermarkt | Video klaar op voice-over na (`2026-12-xx_upfront/`), echte productfoto's van upfront.nl |
 | Hears | Stijlvolle oordoppen na gehoorschade, $22 mln omzet 2025 (Forbes 30 under 30) | Onderzoeken |
 | Meroda Cosmetics | Oprichter 27, zonder investeerders naar bijna €50 mln omzet (Quote) | Onderzoeken |
