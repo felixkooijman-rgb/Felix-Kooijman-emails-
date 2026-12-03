@@ -217,7 +217,12 @@ SFX = [("pop", S(0, 0.5), 0.3, 660), ("pop", S(1, 0.6), 0.35, 880), ("pop", S(3)
        ("pop", S(11, 0.3), 0.3, 990), ("scene", 5, 0.8), ("pop", S(14, 0.3), 0.3, 740),
        ("pop", S(15, 0.3), 0.3, 860), ("pop", S(16, 0.5), 0.3, 740), ("pop", S(17), 0.3, 520)]
 
-R = Reel(HERE, "Gisou", SENT, STARTS, CHAPTERS, SCENE_CH, SCENES, stage_from(ILL), vo_len=TIM[-1][1], sfx_cues=SFX,
+def stage(R, i, t, t0):
+    return _STAGE(R, i, t, t0)
+
+
+_STAGE = stage_from(ILL)
+R = Reel(HERE, "Gisou", SENT, STARTS, CHAPTERS, SCENE_CH, SCENES, stage, vo_len=TIM[-1][1], sfx_cues=SFX,
          board=BOARD, twist_scene=5, cover=cover, music_gain=0.17)
 
 if __name__ == "__main__":

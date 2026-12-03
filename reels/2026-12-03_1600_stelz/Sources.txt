@@ -25,3 +25,6 @@ BRONNEN — Stëlz (De Zolderkamer, Reel 3 dec. 2026 16:00)
 
 NIET GEBRUIKT (onzeker): omzetschatting ~€45 mln (Duo Diligence noemt het zelf een schatting).
 Visuals: eigen generieke blik-illustraties, geen logo's of merkbeelden.
+
+BEELD
+   - Productfoto's van de blikjes: officiële webshop Stëlz, https://www.drinkstelz.com (products.json, cdn.shopify.com), opgehaald 3 dec. 2026.
