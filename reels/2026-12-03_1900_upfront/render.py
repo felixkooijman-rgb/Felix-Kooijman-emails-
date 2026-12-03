@@ -196,9 +196,9 @@ def ill_founders(R, t0, t):
     im = Image.new("RGBA", (960, 780), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     pill(d, 480, 50, "JANUARI 2020", back_out(prog(t, t0 + 0.1, 0.4)), fill=INK, size=44, h=96)
-    ppl = [(170, "Mark de Boer", "medeoprichter", BLUE, 0.18),
-           (480, "Harro Schwencke", "de oude buurjongen", ORANGE, 0.45),
-           (790, "Nick Schijvens", "medeoprichter", GRN, 0.75)]
+    ppl = [(170, "Mark de Boer", "medeoprichter", BLUE, 0.31),
+           (480, "Harro Schwencke", "de oude buurjongen", ORANGE, 0.63),
+           (790, "Nick Schijvens", "medeoprichter", GRN, 0.8)]
     for cx, nm, sub, col, fr in ppl:
         q = back_out(prog(t, R.T(S(3, fr)), 0.45))
         if q > 0.05:
@@ -431,8 +431,8 @@ def cover(R):
     return img
 
 
-SFX = [("thud", S(0, 0.55), 0.8), ("pop", S(1), 0.3, 700), ("pop", S(3, 0.18), 0.3, 660),
-       ("pop", S(3, 0.45), 0.3, 780), ("pop", S(3, 0.75), 0.3, 900), ("pop", S(5, 0.0), 0.3, 620),
+SFX = [("thud", S(0, 0.55), 0.8), ("pop", S(1), 0.3, 700), ("pop", S(3, 0.31), 0.3, 660),
+       ("pop", S(3, 0.63), 0.3, 780), ("pop", S(3, 0.8), 0.3, 900), ("pop", S(5, 0.0), 0.3, 620),
        ("pop", S(5, 0.33), 0.3, 740), ("pop", S(5, 0.66), 0.3, 860), ("thud", S(8), 0.7),
        ("thud", S(9, 0.4), 0.4), ("pop", S(10), 0.3, 760), ("pop", S(11, 0.3), 0.35, 990),
        ("pop", S(13), 0.25, 600), ("pop", S(14), 0.25, 720), ("pop", S(15), 0.3, 880),

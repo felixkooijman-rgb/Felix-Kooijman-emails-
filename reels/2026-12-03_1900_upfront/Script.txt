@@ -1,0 +1,10 @@
+DE ZOLDERKAMER — UPFRONT · 60,4 s · 9:16 · voice-over: Felix via ElevenLabs (stem Remko), 1,08x
+
+HOOKS (score)
+A. Afwijzing → eigen winkel: "Albert Heijn wilde hun eiwitreep eerst niet. Nu hebben ze hun eigen supermarkt." -> 90 (GEKOZEN)
+B. Klein begin: "Deze eiwitreep werd gekneed op een keukentafel. Nu: €70 miljoen omzet."       -> 78
+C. Gemist doel: "Ze groeiden van 6 naar 70 miljoen. En toch misten ze hun doel."               -> 72
+
+VOICE-OVER: zie Script_VO.txt. Timing per zin: Assets/timings.json.
+Muziek: hergebruikt van de (niet geplaatste) Coolblue-video. Productfoto's: upfront.nl.
+Opnieuw renderen: python3 render.py all
