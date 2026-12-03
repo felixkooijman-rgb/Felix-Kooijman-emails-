@@ -15,7 +15,12 @@ Richting (feedback Felix, 2 dec.): kies populaire, trending merken voor een jong
 ## Backlog: opkomende Nederlandse start-ups (feedback Felix, 3 dec.)
 | Merk | Invalshoek | Status |
 |---|---|---|
-| Hears | Stijlvolle oordoppen na gehoorschade, $22 mln omzet 2025 (Forbes 30 under 30) | Onderzoeken |
-| Meroda Cosmetics | Oprichter 27, zonder investeerders naar bijna €50 mln omzet (Quote) | Onderzoeken |
 
 Planning (Felix, 3 dec.): 3 posts per dag.
+
+## Vrijdag 4 dec. (3 posts) — wachten op voice-overs van Felix
+| Tijd | Merk | Map | Status |
+|---|---|---|---|
+| 12:00 | Hears | `2026-12-04_1200_hears/` | Beeld klaar, wacht op voice-over |
+| 16:00 | Meroda | `2026-12-04_1600_meroda/` | Beeld klaar, wacht op voice-over |
+| 19:00 | Gisou | `2026-12-04_1900_gisou/` | Beeld klaar, wacht op voice-over |
