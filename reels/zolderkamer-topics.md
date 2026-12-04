@@ -23,6 +23,6 @@ Planning (Felix, 3 dec.): 3 posts per dag.
 |---|---|---|---|
 | 15:00 | Hears | `2026-12-04_1200_hears/` | Niet geplaatst: plaatsing onderbroken, wacht op Felix |
 | 16:00 | Meroda | `2026-12-04_1600_meroda/` | Niet geplaatst, wacht op Felix |
-| 18:00 | Gisou | `2026-12-04_1900_gisou/` | Ingepland (Instagram) |
+| 18:00 | Gisou | `2026-12-04_1900_gisou/` | Niet geplaatst, wacht op Felix |
 
 Vaste posttijden (Felix, 3 dec.): 15:00, 16:00 en 18:00. Altijd echte productfoto's.
