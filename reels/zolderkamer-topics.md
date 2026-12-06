@@ -26,3 +26,12 @@ Planning (Felix, 3 dec.): 3 posts per dag.
 | 18:00 | Gisou | `2026-12-04_1900_gisou/` | Niet geplaatst, wacht op Felix |
 
 Vaste posttijden (Felix, 3 dec.): 15:00, 16:00 en 18:00. Altijd echte productfoto's.
+
+## Maandag 7 dec. (3 posts: 15:00, 16:00, 18:00) — scripts klaar, wacht op voice-overs + productfoto's
+Nieuwe stijl (n.a.v. Instagram-cijfers 3 dec.): ca. 40 s, hook in de eerste zin, deel-/tag-oproep aan het eind.
+
+| Tijd | Merk | Map | Status |
+|---|---|---|---|
+| 15:00 | Mr Marvis | `2026-12-07_1500_mrmarvis/` | Script, caption, bronnen klaar |
+| 16:00 | Swapfiets | `2026-12-07_1600_swapfiets/` | Script, caption, bronnen klaar |
+| 18:00 | Daily Paper | `2026-12-07_1800_dailypaper/` | Script, caption, bronnen klaar |
