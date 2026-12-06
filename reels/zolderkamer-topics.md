@@ -32,6 +32,8 @@ Nieuwe stijl (n.a.v. Instagram-cijfers 3 dec.): ca. 40 s, hook in de eerste zin,
 
 | Tijd | Merk | Map | Status |
 |---|---|---|---|
-| 15:00 | Mr Marvis | `2026-12-07_1500_mrmarvis/` | Script, caption, bronnen klaar |
+| — | Mr Marvis | `2026-12-07_1500_mrmarvis/` | Afgekeurd door Felix (6 dec.) |
 | 16:00 | Swapfiets | `2026-12-07_1600_swapfiets/` | Script, caption, bronnen klaar |
-| 18:00 | Daily Paper | `2026-12-07_1800_dailypaper/` | Script, caption, bronnen klaar |
+| — | Daily Paper | `2026-12-07_1800_dailypaper/` | Afgekeurd door Felix (6 dec.) |
+
+Feedback Felix (6 dec.): Swapfiets goed; Mr Marvis en Daily Paper niet. Zoek merken die elke jongere kent/gebruikt (zoals Upfront, Stëlz, Swapfiets).
