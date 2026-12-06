@@ -54,7 +54,7 @@ SCENES = [
     dict(label="JOUW OORDEEL", title="Toekomst of hobby?", src=""),
 ]
 BOARD = [
-    "HOOK — Foto Swapfiets in Groningen; stempel 'BRAKKE FIETS'; pill 'FIETSABONNEMENT'.",
+    "HOOK — Foto Swapfiets-vlag (Groningen), daarna Swapfiets met blauwe voorband; stempel 'BRAKKE FIETS'; pill 'FIETSABONNEMENT'.",
     "TITEL — Foto rij Swapfietsen; naam 'Swapfiets'.",
     "OPRICHTERS — Drie silhouetten + naamkaartjes Obers, De Bruijn, Burger; pill 'TU DELFT'; teller 40 fietsen (eind 2014).",
     "IDEE — Foto Swapfiets; pill 'PER MAAND'; pill 'KAPOT? NIEUWE FIETS'; pill 'BLAUWE VOORBAND'.",
@@ -65,11 +65,11 @@ BOARD = [
 ]
 
 SPEC = [
-    ([dict(k="photo", f="swap_0.jpg", w=470, h=560, x=480, y=300, rot=-3, crop=(0.5, 0.55), till=(1, 0.0)),
+    ([dict(k="photo", f="swap_1.jpg", w=420, h=560, x=480, y=300, rot=-3, crop=(0.5, 0.45), till=(1, 0.0)),
       dict(k="stamp", t="BRAKKE FIETS", x=480, y=560, at=(0, 0.6), till=(1, 0.0)),
-      dict(k="photo", f="swap_4.jpg", w=560, h=420, x=480, y=260, rot=2, at=(1, 0.0)),
+      dict(k="photo", f="swap_2.jpg", w=560, h=420, x=480, y=260, rot=2, at=(1, 0.0)),
       dict(k="pill", t="FIETSABONNEMENT", x=480, y=560, at=(1, 0.5), fill=SWAP, size=50, h=106)], False),
-    ([dict(k="photo", f="swap_3.jpg", w=560, h=430, x=480, y=250),
+    ([dict(k="photo", f="swap_4.jpg", w=600, h=400, x=480, y=250),
       dict(k="text", t="Swapfiets", x=480, y=590, size=130, at=(2, 0.3)),
       dict(k="text", t="fietsabonnement uit Delft", x=480, y=690, size=38, font=XB, col=GREY, at=(2, 0.5))], False),
     ([dict(k="person", x=170, y=200, col=SWAP, at=(3, 0.0)),
@@ -109,8 +109,8 @@ ILL = make_ill(SPEC, S, P)
 def cover(R):
     img = R.cover_base("FIETSABONNEMENT", ["Drie studenten.", "Brakke fietsen.", "Nooit winst."],
                        "Het verhaal achter Swapfiets")
-    paste_layer(img, photo_card(P("swap_0.jpg"), 560, 660, crop=(0.5, 0.55)), 400, 1190, 1.0, -4)
-    paste_layer(img, photo_card(P("swap_2.jpg"), 330, 260), 830, 1360, 1.0, 6)
+    paste_layer(img, photo_card(P("swap_2.jpg"), 600, 520, crop=(0.4, 0.6)), 400, 1180, 1.0, -4)
+    paste_layer(img, photo_card(P("swap_0.jpg"), 300, 400), 840, 1360, 1.0, 6)
     return img
 
 

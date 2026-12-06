@@ -60,10 +60,10 @@ BOARD = [
     "AFSLUITING — Kaarten NOG STEEDS vs OVERGESTAPT + 'Stuur naar die ene vriend'.",
 ]
 SPEC = [
-    ([dict(k="photo", f="tb_0.jpg", w=470, h=560, x=480, y=300, rot=-3, crop=(0.5, 0.5)),
+    ([dict(k="photo", f="tb_1.jpg", w=580, h=440, x=480, y=280, rot=-3, crop=(0.5, 0.5)),
       dict(k="pill", t="21 JAAR · STUDENT", x=480, y=600, at=(0, 0.2), fill=INK, size=46, h=100, till=(1, 0.0)),
       dict(k="pill", t="NU MILJARDEN WAARD", x=480, y=600, at=(1, 0.3), fill=ORA, size=46, h=100)], False),
-    ([dict(k="photo", f="tb_1.jpg", w=580, h=420, x=480, y=240),
+    ([dict(k="photo", f="tb_0.jpg", w=420, h=440, x=480, y=240, crop=(0.5, 0.35)),
       dict(k="text", t="Thuisbezorgd", x=480, y=580, size=110, at=(2, 0.3)),
       dict(k="text", t="begonnen in Enschede", x=480, y=680, size=38, font=XB, col=GREY, at=(2, 0.5))], False),
     ([dict(k="photo", f="tb_3.jpg", w=330, h=440, x=250, y=260, rot=-3, crop=(0.5, 0.3)),
@@ -98,7 +98,7 @@ ILL = make_ill(SPEC, S, P)
 
 def cover(R):
     img = R.cover_base("€4,1 MILJARD", ["Eén student.", "Eén website.", "Miljarden."], "Het verhaal achter Thuisbezorgd")
-    paste_layer(img, photo_card(P("tb_0.jpg"), 560, 660), 400, 1190, 1.0, -4)
+    paste_layer(img, photo_card(P("tb_1.jpg"), 640, 500), 420, 1180, 1.0, -4)
     paste_layer(img, photo_card(P("tb_3.jpg"), 300, 380, crop=(0.5, 0.3)), 830, 1330, 1.0, 6)
     return img
 

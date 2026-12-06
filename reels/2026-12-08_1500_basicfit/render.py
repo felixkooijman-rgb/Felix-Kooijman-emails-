@@ -76,7 +76,7 @@ SPEC = [
       dict(k="count", to=1000000, fmt="{:,.0f}", suf="+", x=480, y=190, size=120, at=(6, 0.15), dur=1.2,
            label="LEDEN", col=ORA),
       dict(k="pill", t="NAAR DE BEURS", x=480, y=370, at=(6, 0.65), fill=GRN, size=42, h=92),
-      dict(k="photo", f="bf_1.jpg", w=300, h=300, x=230, y=560, rot=-4, at=(7, 0.2)),
+      dict(k="photo", f="bf_2.jpg", w=320, h=200, x=230, y=560, rot=-4, at=(7, 0.2)),
       dict(k="name", t="1000e club", sub="Tilburg", w=380, x=660, y=560, size=50, at=(7, 0.5), fill=ORA,
            fg=WHITE, )], False),
     ([dict(k="count", to=2150, fmt="{:,.0f}", pre="±", x=480, y=150, size=140, at=(9, 0.2), dur=1.4, label="CLUBS",
