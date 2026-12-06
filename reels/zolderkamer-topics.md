@@ -32,8 +32,19 @@ Nieuwe stijl (n.a.v. Instagram-cijfers 3 dec.): ca. 40 s, hook in de eerste zin,
 
 | Tijd | Merk | Map | Status |
 |---|---|---|---|
-| — | Mr Marvis | `2026-12-07_1500_mrmarvis/` | Afgekeurd door Felix (6 dec.) |
+| — | Mr Marvis | `_afgekeurd/mrmarvis/` | Afgekeurd door Felix (6 dec.) |
 | 16:00 | Swapfiets | `2026-12-07_1600_swapfiets/` | Script, caption, bronnen klaar |
-| — | Daily Paper | `2026-12-07_1800_dailypaper/` | Afgekeurd door Felix (6 dec.) |
+| — | Daily Paper | `_afgekeurd/dailypaper/` | Afgekeurd door Felix (6 dec.) |
 
 Feedback Felix (6 dec.): Swapfiets goed; Mr Marvis en Daily Paper niet. Zoek merken die elke jongere kent/gebruikt (zoals Upfront, Stëlz, Swapfiets).
+
+Nieuwe keuze Felix (6 dec.): Thuisbezorgd, Basic-Fit, Tikkie, Booking.com, Fernandes (+ Swapfiets).
+
+| Moment | Merk | Map | Status |
+|---|---|---|---|
+| ma 7 dec. 15:00 | Thuisbezorgd | `2026-12-07_1500_thuisbezorgd/` | Script, caption, bronnen klaar; wacht op VO + foto's |
+| ma 7 dec. 16:00 | Swapfiets | `2026-12-07_1600_swapfiets/` | Script, caption, bronnen klaar; wacht op VO + foto's |
+| ma 7 dec. 18:00 | Tikkie | `2026-12-07_1800_tikkie/` | Script, caption, bronnen klaar; wacht op VO + foto's |
+| di 8 dec. 15:00 | Basic-Fit | `2026-12-08_1500_basicfit/` | Script, caption, bronnen klaar; wacht op VO + foto's |
+| di 8 dec. 16:00 | Booking.com | `2026-12-08_1600_booking/` | Script, caption, bronnen klaar; wacht op VO + foto's |
+| di 8 dec. 18:00 | Fernandes | `2026-12-08_1800_fernandes/` | Script, caption, bronnen klaar; wacht op VO + foto's |
