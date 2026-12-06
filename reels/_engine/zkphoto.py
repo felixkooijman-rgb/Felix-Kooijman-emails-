@@ -5,7 +5,7 @@ import os
 
 from PIL import Image, ImageDraw, ImageFilter
 
-from zk import (BLACK, GREY, GRN, INK, RED, SEMI, WHITE, XB, back_out, draw_text, ease_out, font, mix, prog,
+from zk import (text_size, BLACK, GREY, GRN, INK, RED, SEMI, WHITE, XB, back_out, draw_text, ease_out, font, mix, prog,
                 rrect, shadow_card)
 
 
@@ -106,7 +106,10 @@ def vote(d, p1, p2, q, left, right, bg, lcol=GRN, rcol=RED):
         cx = x0 + 195
         y = 300 - 40 * (len(big) - 1)
         for ln in big:
-            draw_text(d, (cx, y), ln, font(BLACK, 72 if len(ln) > 6 else 92), WHITE, "mm")
+            sz = 72 if len(ln) > 6 else 92
+            while sz > 40 and text_size(ln, font(BLACK, sz))[0] > 350:
+                sz -= 4
+            draw_text(d, (cx, y), ln, font(BLACK, sz), WHITE, "mm")
             y += 80
         y = 430
         for ln in small:
