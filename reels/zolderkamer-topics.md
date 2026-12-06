@@ -42,9 +42,11 @@ Nieuwe keuze Felix (6 dec.): Thuisbezorgd, Basic-Fit, Tikkie, Booking.com, Ferna
 
 | Moment | Merk | Map | Status |
 |---|---|---|---|
-| ma 7 dec. 15:00 | Thuisbezorgd | `2026-12-07_1500_thuisbezorgd/` | Script, caption, bronnen klaar; wacht op VO + foto's |
-| ma 7 dec. 16:00 | Swapfiets | `2026-12-07_1600_swapfiets/` | Script, caption, bronnen klaar; wacht op VO + foto's |
-| ma 7 dec. 18:00 | Tikkie | `2026-12-07_1800_tikkie/` | Script, caption, bronnen klaar; wacht op VO + foto's |
-| di 8 dec. 15:00 | Basic-Fit | `2026-12-08_1500_basicfit/` | Script, caption, bronnen klaar; wacht op VO + foto's |
-| di 8 dec. 16:00 | Booking.com | `2026-12-08_1600_booking/` | Script, caption, bronnen klaar; wacht op VO + foto's |
-| di 8 dec. 18:00 | Fernandes | `2026-12-08_1800_fernandes/` | Script, caption, bronnen klaar; wacht op VO + foto's |
+| ma 7 dec. 15:00 | Thuisbezorgd | `2026-12-07_1500_thuisbezorgd/` | Final_Video klaar (VO Remko via Runway, echte foto's Wikimedia Commons) |
+| ma 7 dec. 16:00 | Swapfiets | `2026-12-07_1600_swapfiets/` | Final_Video klaar (VO Remko via Runway, echte foto's Wikimedia Commons) |
+| ma 7 dec. 18:00 | Tikkie | `2026-12-07_1800_tikkie/` | VO klaar; wacht op echte foto's (Tikkie-screenshot) |
+| di 8 dec. 15:00 | Basic-Fit | `2026-12-08_1500_basicfit/` | Final_Video klaar (VO Remko via Runway, echte foto's Wikimedia Commons) |
+| di 8 dec. 16:00 | Booking.com | `2026-12-08_1600_booking/` | Final_Video klaar (VO Remko via Runway, echte foto's Wikimedia Commons) |
+| di 8 dec. 18:00 | Fernandes | `2026-12-08_1800_fernandes/` | VO klaar; wacht op echte foto's (flesje/blikje) |
+
+Werkwijze (6 dec.): ElevenLabs-account is gratis en op (reset 19 dec.). Voice-overs nu via Runway met dezelfde stem (Remko, voiceId vjeU1L5RIGPyrwuboFwz, eleven_v4, nl) — ca. 2 credits per video. Timing automatisch via `python3 _engine/autotime.py <map>` (silencedetect + DP).
